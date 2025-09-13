@@ -1,0 +1,61 @@
+body {
+    position: relative;
+    background-image: url("computer.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center; 
+    background-attachment: fixed;
+    background-color: black;
+}
+.text-center{
+    margin-top: 40px;
+    color: white;
+    -webkit-text-stroke: 3px;
+    -webkit-text-stroke-color: rgb(149, 0, 255);
+}
+#first{
+    font-size: 1em;
+}
+#second{
+    font-size: 5em;
+}
+.btn{
+    margin: 30px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  animation: button 2s ease-in-out infinite;
+  font-style: inherit;
+}
+
+@keyframes button{
+    50%{background-color: rgb(32, 158, 158);}
+    100%{background-color: darkblue;}
+}
+.wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    width: 80vw;
+    margin: 40px auto;
+    gap: 20px;
+}
+.wrapper > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 12px;
+    color: rgb(255, 255, 255);
+    font-size: 3em;
+    -webkit-text-stroke: 3px;
+    -webkit-text-stroke-color: black;
+}
+.navbar-nav{
+    font-style: oblique;
+    font-size: 1em;
+}
+.material-icons.custom-size {
+  font-size: 48px !important; /* Adjust the value as needed */
+}

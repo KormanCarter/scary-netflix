@@ -1,0 +1,58 @@
+.hero-container {
+  background-image: url('hero-image.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 800px; /* adjust to whatever you need */
+  position: relative; /* makes child positioning possible */
+}
+
+.start {
+  position: absolute; /* place it on top of the image */
+  bottom: 20px;       /* distance from the bottom */
+  left: 50%;
+  transform: translateX(-50%); /* center horizontally */
+  
+  z-index: 2;
+  font-size: 3em;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: black; /* make it visible on the image */
+  background-color: whitesmoke;
+}
+.images {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  
+
+  .image-item {
+    display: flex;
+    flex-direction: column; // stack image + text vertically
+    align-items: center; // center caption under image
+    text-align: center;
+
+    img.h {
+      width: 300px;   // uniform width
+      height: 200px;  // uniform height
+      object-fit: cover; // crop nicely without distortion
+      border-radius: 8px; // optional rounded corners
+    }
+
+    .Ideas {
+      margin-top: 8px;
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #333;
+    }
+  }
+}
+.white-container{
+  position: relative;
+  text-align: center;
+}
+.dark-container {
+  background-color: #ada0a0 !important; /* light grey */
+  padding: 40px 20px;
+  margin-top: 40px;
+  border-radius: 8px;
+}
+

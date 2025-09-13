@@ -1,0 +1,106 @@
+.hero-container {
+  background-image: url("burger-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 800px; /* adjust to whatever you need */
+  position: relative; /* makes child positioning possible */
+}
+
+.start {
+  position: absolute; /* place it on top of the image */
+  bottom: 30%; /* distance from the bottom */
+  left: 50%;
+  transform: translateX(-50%); /* center horizontally */
+  z-index: 2;
+  font-size: 3em;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: black; /* make it visible on the image */
+  background-color: whitesmoke;
+}
+
+.grey-box {
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%; /* Adjusted for better fit */
+  height: 500px;
+  z-index: 2;
+  font-size: 2em;
+  height: auto;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: black;
+  background-color: rgb(173, 170, 170);
+  padding: 30px 70px; /* Adds internal spacing */
+  text-align: left; /* Centers text horizontally */
+  display: block; /* Removes flexbox properties for simplicity */
+}
+
+.cool {
+  margin-right: 200px;
+}
+
+.bengal {
+  text-align: center;
+  padding-top: 150px;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 1; /* Makes stars filled/solid */
+  font-size: 20px; /* Adjust size as needed */
+  color: #ff0707; /* Gold/yellow color; change to fit your theme */
+}
+
+.rate-class {
+  text-align: center;
+  font-size: 1em;
+}
+
+.Reviews {
+  font-size: 1.5em;
+  margin-left: 6px;
+}
+
+.rating {
+  padding-top: 10px;
+}
+
+.btn-save {
+  background-color: #dc3545; /* Bootstrap's red */
+  border-color: #dc3545;
+  border-radius: 20px; /* Rounded edges */
+  padding: 8px 16px; /* Comfortable size */
+  color: white; /* White text for contrast */
+}
+
+.btn-save:hover {
+  background-color: #c82333; /* Darker red on hover */
+  border-color: #c82333;
+}
+
+.recipe-section {
+  max-width: 800px;
+}
+
+.ingredients-list, .directions-list {
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.ingredients-list li, .directions-list li {
+  margin-bottom: 0.5rem;
+}
+
+.intro-text {
+  font-style: italic;
+  margin-bottom: 2rem;
+  color: #000000;
+  background-color: #bcbcbc;
+  margin: 30px 30px;
+  font-size: 2em;
+  word-spacing: 5px;
+}
+
+.directions-list {
+  justify-content: flex-end;
+}/*# sourceMappingURL=s.css.map */

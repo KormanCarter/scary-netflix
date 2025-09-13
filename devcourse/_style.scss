@@ -1,0 +1,18 @@
+.navbar {
+    position: fixed !important;
+    bottom: 0;
+    top: auto;
+    width: 100vw;
+    height: auto;
+    font-size: 18px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background: white !important; /* Solid white background */
+    /* Or use any color you prefer like: background: #333 !important; */
+}
+
+.navbar-nav {
+    display: flex !important;
+    justify-content: space-around !important; /* or space-evenly */
+    width: 100% !important;
+    flex: 1 !important;
+}

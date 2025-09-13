@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box">
+  <img src="sahur.jpg" alt="tungtung" id="tung" class="tungtung">
+  <img src="sahur_shark.png" alt="tungtung" id="both" class="tungtung">
+  <img src="shark.png" alt="tungtung" id = "shark" class="tungtung">
+  <img src="Bombardino-Crocodillo.png" alt="Bombardino-Crocodillo" id="Bombardino-Crocodillo">
+  <img src="tnt.png" alt="tnt" id="tnt" >
+  <img src="explosion.png" alt="explosion" id="explosion">
+  <img src="trooper.png" alt="skull" id="skull">
+  <img src="grave.png" alt="grave" id="grave">
+</div>
+<div class="speech-container">
+  <div class="speech-bubble">WHATS UP PUNK!</div>
+  <div class="speech">PLEASE NO!</div>
+  <div class="speech2">COME HERE!</div>
+</div>
+<audio id="myAudio" src="tung-tung.mp3" type="audio/mpeg"></audio>
+<audio id="fighting" src="Fighting.mp3" type="audio/mpeg"></audio>
+<audio id="falling" src="falling.mp3" type="audio/mpeg"></audio>
+<audio id="L" src="L.mp3" type="audio/mpeg"></audio>
+
+<script>
+const myAudio   = document.getElementById("myAudio");
+  const fighting  = document.getElementById("fighting");
+  const falling   = document.getElementById("falling");
+  const L         = document.getElementById("L");
+
+
+  const audios = [
+    [myAudio, 0, 5],
+    [fighting, 2, 4.5],
+    [falling, 2, 6],
+    [L, 0, null]
+  ];
+
+  let current = 0;
+
+  function playNext() {
+    if (current >= audios.length) return;
+
+    const [audio, start, end] = audios[current];
+    audio.currentTime = start; 
+    audio.play();
+
+    if (end === null) {
+      audio.onended = () => {
+        current++;
+        playNext();
+      };
+    } else {
+      const duration = (end - start) * 1000; 
+      setTimeout(() => {
+        audio.pause();
+        audio.currentTime = 0;
+        current++;
+        playNext();
+      }, duration);
+    }
+  }
+
+
+  document.addEventListener("click", () => {
+    playNext();
+  }, { once: true });
+</script>
+</script>
+</body>
+</html>

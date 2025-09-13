@@ -1,0 +1,22 @@
+.navbar {
+  position: fixed !important;
+  bottom: 0;
+  top: auto;
+  width: 100vw;
+  height: auto;
+  display: flex; /* Added */
+  flex-direction: row; /* Changed to row for horizontal layout */
+  justify-content: space-between; /* Evenly distributes items */
+  align-items: center; /* Vertically centers items */
+  font-size: 18px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  gap: 20px;
+  /* Removed text-align and word-spacing */
+}
+
+.navbar-nav {
+  display: flex !important;
+  justify-content: space-around !important; /* or space-evenly */
+  width: 100% !important;
+  flex: 1 !important;
+}/*# sourceMappingURL=style.css.map */
